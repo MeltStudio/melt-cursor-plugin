@@ -26,6 +26,7 @@ Ask for it in the agent chat (for example "run the endpoint check") or type its 
 | `/melt-dev-debug` | `melt-dev:debug` |
 | `/melt-dev-help` | `melt-dev:help` |
 | `/melt-dev-link` | `melt-dev:link` |
+| `/melt-dev-onboard` | `melt-dev:onboard` |
 | `/melt-dev-plan` | `melt-dev:plan` |
 | `/melt-dev-pr` | `melt-dev:pr` |
 | `/melt-dev-review` | `melt-dev:review` |
