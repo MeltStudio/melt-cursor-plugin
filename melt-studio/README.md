@@ -21,6 +21,7 @@ Ask for it in the agent chat (for example "run the endpoint check") or type its 
 | Skill | Melt name |
 |---|---|
 | `/melt-company-daily-report-reminders` | `melt-company:daily-report-reminders` |
+| `/melt-company-incident-triage` | `melt-company:incident-triage` |
 | `/melt-company-verify-endpoint` | `melt-company:verify-endpoint` |
 | `/melt-dev-architecture-ai` | `melt-dev:architecture-ai` |
 | `/melt-dev-cost-audit` | `melt-dev:cost-audit` |

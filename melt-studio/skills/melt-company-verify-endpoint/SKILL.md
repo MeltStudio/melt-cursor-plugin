@@ -1,6 +1,6 @@
 ---
 name: melt-company-verify-endpoint
-description: Verifies your work laptop against Melt's endpoint-security baseline, then submits the result. Use when you say "run the endpoint check", "verify my laptop", "security self-check", "check my device", or are asked to attest your device.
+description: Verifies a computer you use for work (your laptop, or any other machine signed into GitHub, work email, Slack or client tools) against Melt's endpoint-security baseline, including how GitHub is signed in, then submits the result. Use when you say "run the endpoint check", "verify my laptop", "security self-check", "check my device", or are asked to attest your device.
 ---
 
 # melt-company-verify-endpoint
